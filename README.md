@@ -1,67 +1,41 @@
-# Hi there! I'm Daniel 👋
+<a href="https://rustconveyorfilters.com">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/conveyor-dark.svg">
+<img src="assets/conveyor-light.svg" width="100%" alt="An industrial conveyor whose screen cycles through Daniel Tostes and his projects">
+</picture>
+</a>
 
-Like many developers, I love solving real problems through code. I'm a fullstack developer based in Brazil, and I get excited about creating tools that make people's lives easier. These days, you'll find me working with Next.js, TypeScript, and crafting smooth user experiences with Tailwind CSS.
+# Daniel Tostes
 
-## My Latest Project: Rust Conveyor Filters
+I'm a product engineer from Brazil. I work at [PayNow](https://paynow.gg) and [RustHelp](https://rusthelp.com). My own projects usually start with a game I'm playing.
 
-[![Discord](https://img.shields.io/discord/1272807564693995520?style=flat&logo=discord&logoColor=5865F2&label=Discord&labelColor=FFFFFF&color=000000)](https://discord.gg/DGzAHXvU93)
+<p>
+<a href="https://www.linkedin.com/in/danieltostes/"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="https://x.com/ohtostt"><img src="assets/link-x.svg" height="34" alt="X"></a>
+<a href="https://discord.gg/DGzAHXvU93"><img src="assets/link-discord.svg" height="34" alt="Discord"></a>
+<a href="https://buymeacoffee.com/danieltostes"><img src="assets/link-coffee.svg" height="34" alt="Buy me a coffee"></a>
+</p>
 
-Ever spent hours setting up conveyor filters in Rust, only to realize you need to do it again next wipe? Yeah, me too. That's why I built Rust Conveyor Filters – a tool that lets you create, save, and share your loot sorting setups without wasting your time every week.
+## What I work with
 
-Think of it as your companion for base organization. You can experiment with different filter configurations, share your setups with others, and even import your existing in-game filters and save them for later use.
+<table>
+<tr><td><b>Applied AI</b></td><td>LLM pipelines, embeddings, vector search, computer vision</td></tr>
+<tr><td><b>Cloud</b></td><td>Docker, CI/CD, preview environments, object storage, observability</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL, Redis, scheduled pipelines, web data extraction</td></tr>
+<tr><td><b>Payments</b></td><td>Checkout, subscriptions, localization</td></tr>
+<tr><td><b>Frontend</b></td><td>TypeScript, React, Next.js, rich text editors, 3D on the web</td></tr>
+</table>
 
-### What Makes It Special
-- 🛠️ Design your filters visually, just like you would in-game
-- 🔄 Take your work straight into Rust with import/export features
-- 📚 Browse what others have created and spend no time at all
-- 📱 Works smoothly on both your PC and phone
-- 🌙 Easy on the eyes with dark and light modes
+## What I'm building
 
-### The Community Aspect
-What started as a personal tool has grown into something bigger. Players are sharing their setups, creating dozens of filters, and suggesting improvements. I love seeing how people use the tool I crafted with so much love! Through community feedback I've fixed numerous bugs and added features based on real player requests – it's been an amazing journey of continuous improvement.
+### [Rust Conveyor Filters](https://rustconveyorfilters.com)
 
-## Let's Connect!
+I got tired of setting up the same conveyor filters every wipe, so I made a site to build, save and share them. You can import your filters from Rust and export them back. New items show up on their own after a game update, and AI tags the public filters. The code is [open source](https://github.com/tostesdaniel/rust-conveyor-filters).
 
-I'm always excited to meet fellow developers and Rust players. Here's where you can find me:
+<a href="https://rustconveyorfilters.com"><img src="assets/shot-conveyor-filters.webp" width="100%" alt="Browsing shared filters on Rust Conveyor Filters"></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danieltostes/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tostesdaniel)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/DGzAHXvU93)
+### [Skill Tree View for PAYDAY 3](https://www.nexusmods.com/payday3/mods/591)
 
-## Support the Journey
+Update 3.12 dumped all 148 skills into one long list, and making a build turned into doomscrolling. My mod puts them back in skill trees. You can search, filter, and see which skills fit your loadout.
 
-Running and improving this project takes time and resources. If you find it useful and want to help keep it going, consider supporting it:
-
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/danieltostes)
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/danieltostes)
-
-Your support helps cover server costs and enables me to dedicate more time to adding new features and maintaining the project. Every contribution, no matter how small, makes a difference!
-
-## 🛠️ Tech Stack & Tools
-
-### Core
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=flat&logo=react-query&logoColor=white)
-
-### Backend & Database
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat&logo=drizzle&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis KV](https://img.shields.io/badge/Redis_KV-DC382D?style=flat&logo=redis&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-
-### Testing & Quality
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat&logo=prettier&logoColor=black)
-
-### Infrastructure & Deployment
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+<a href="https://www.nexusmods.com/payday3/mods/591"><img src="assets/shot-skill-tree-view.webp" width="100%" alt="The Cunning skill tree in Skill Tree View"></a>
